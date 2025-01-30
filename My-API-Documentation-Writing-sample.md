@@ -22,3 +22,35 @@ How can you use stripe API??
 - You can use it to check ur balance.
 - You can create charges.
 - You can do many more things.
+
+### Balance
+You can use balance request to find out the balance available on your credit card.
+
+Only `GET operation` is possible with this request.
+
+`Endpoint` for this operation: `{{baseUrl}}/v1/balance`
+
+Response will return the standard codes as below:  
+Response code `200: OK`  
+`{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "usd",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "usd",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ]
+}`
