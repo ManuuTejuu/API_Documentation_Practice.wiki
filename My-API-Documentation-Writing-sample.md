@@ -30,6 +30,7 @@ Only `GET operation` is possible with this request.
 
 `Endpoint` for this operation: `{{baseUrl}}/v1/balance`
 
+#### Responses 
 Response will return the standard codes as below:  
 Response code `200: OK`  
 `{
