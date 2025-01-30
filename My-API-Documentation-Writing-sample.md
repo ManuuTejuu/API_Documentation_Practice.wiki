@@ -54,4 +54,7 @@ Response code `200: OK`
             }
         }
     ]
-}`
+}`  
+
+#### Parameters
+Prarameter1: ............. 
