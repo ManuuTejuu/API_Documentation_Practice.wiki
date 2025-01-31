@@ -4,7 +4,14 @@ This is the technical writing portfolio of Sai Manoj Kumar Nakkina
 
 ## Introduction
 What is Stripe? What is this Stripe API is all about? How can you ise this API for... Financial Services
-Stripe API is .............
+Stripe API is ...  
+The Stripe API is organized around [REST](http://en.wikipedia.org/wiki/Representational_State_Transfer). Our API has predictable resource-oriented URLs, accepts [form-encoded](https://en.wikipedia.org/wiki/POST_(HTTP)#Use_for_submitting_web_forms) request bodies, returns [JSON-encoded](http://www.json.org/) responses, and uses standard HTTP response codes, authentication, and verbs.
+
+You can use the Stripe API in test mode, which doesn’t affect your live data or interact with the banking networks. The API key you use to [authenticate](https://docs.stripe.com/api/authentication) the request determines whether the request is live mode or test mode.
+
+The Stripe API doesn’t support bulk updates. You can work on only one object per request.
+
+The Stripe API differs for every account as we release new [versions](https://docs.stripe.com/api/versioning) and tailor functionality.
 
 ## How to connect to the Stripe API?
 To connect to Stripe API, you need to.....
